@@ -31,21 +31,18 @@
       "character/1511": "3bfa217dfd8baef68b4740d83109e7539746e468471bc78c897db7ed234cd78e",
       "character/1513": "2435a23cba3ac06b8277ce47472f06f8d35ac0dcccc5e04eea8dc4512aeacc0b",
       "character/1514": "92fa0d4d6e6dc6370d300ef081a48e21d0ecf6580330e87e676614188af160da",
-      "character/1515": "3cc62f2cf5a95808a6bdf3479a2eba31e20c84744bcec295c269943ec45823e7",
+      "character/1515": "cccd3f98f85e616b67a68d3828c14d284803cfe2c4ae16d254d6f902bf664801",
       "character/8009": "fa36c4ad22d1a128506d4f4366712f44236079d77eebe3a6a2627c261e055826",
       "character/8010": "f53bb8edca27ed3cf5e90a7b96065483020c04190189a907ee4efe1a78faec8c",
       "lightcone": "ba652b7182efd7e82b0d24ae6fb8b84f0c694048d11505c8019ab4226b44ca99",
       "lightcone/23066": "8e21d9709cefe21dfa81ab1f6b88f9567db5393719497910e3cc358ee7e595dc",
       "lightcone/23067": "5a3b8b18bbc71e2d4a18c50e67b6c03ba90bae74024756c4d90b86052ffebf0c",
-      "manifest": "bc0f613436479253d10890f12373ae8558d1281fba08d0fd225dcefa17c2e63e",
-      "monster": "43e5937ac6cf9865939371dbb0c05c81ee356287a956712e83126e119e32fe0f",
+      "manifest": "99021b3289f3d1a8cd85f326ea514a2ecfc47e0e4a50c268dc36db1270c428b7",
+      "monster": "f75aae1212cd6db135fd320602214df322537652ecbdb6c7dd647c8548e9345e",
       "monster/5034014": "a049e47f454db290e267f1009375fa9147896407b8eb918ac309b8b3167739d2",
       "relicset": "8bf01ce0a6c3760bbf80644ee2b76aeea6e1605345280f29fe9c7d3fff84a61f"
     },
-    "version": "4.7.54"
+    "version": "4.7.55"
   },
-  "candidate": {
-    "count": 1,
-    "fingerprint": "05a45e1d8e218bb50fb10388aae2917c4e68f610dee84ad087f23411a6775098"
-  }
+  "candidate": null
 }
