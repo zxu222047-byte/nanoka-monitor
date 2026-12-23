@@ -44,5 +44,8 @@
     },
     "version": "4.7.55"
   },
-  "candidate": null
+  "candidate": {
+    "count": 1,
+    "fingerprint": "0fae27fe57b837b8effe76d7a40e1c537893663a084e2013c38b819937558f66"
+  }
 }
