@@ -118,5 +118,8 @@
     },
     "version": "4.8.51"
   },
-  "candidate": null
+  "candidate": {
+    "count": 1,
+    "fingerprint": "00b10b808874f37f4ac2380dd354a37af31489c62932142e4cae141da0ab0d99"
+  }
 }
