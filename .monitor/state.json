@@ -71,12 +71,12 @@
       "character/1506": "f8247113e69afaaf3cc120ab191a682be4921d3ee506911b0e6e753006fe50c4",
       "character/1511": "3bfa217dfd8baef68b4740d83109e7539746e468471bc78c897db7ed234cd78e",
       "character/1513": "2435a23cba3ac06b8277ce47472f06f8d35ac0dcccc5e04eea8dc4512aeacc0b",
-      "character/1601": "05f6f290933d5c262c156e2fac51c5e0c716628069cc06bf42af7f0d99c5ef24",
+      "character/1601": "54b06ceed70625683f5770421d5bb19a905db5dfdf733558b59113d536cf82f0",
       "character/1602": "5a73e540e82f97c571a338e94156a3c9c05042d3c46b50647d94b088acce4b6d",
       "character/8009": "fa36c4ad22d1a128506d4f4366712f44236079d77eebe3a6a2627c261e055826",
       "character/8010": "f53bb8edca27ed3cf5e90a7b96065483020c04190189a907ee4efe1a78faec8c",
-      "character/8011": "f05c34256508243a151f5c1c6826b4ac0bc6652fc9ffa9385d127ba48f4c120a",
-      "character/8012": "c01e9df51aadf930125a6ab6080c098184edf2edf044bf7043a1ada9ab9459b8",
+      "character/8011": "4f7c4a5683dc6afb70a6f73ee6b8f300522773ff9657ef332af3429ae95de8d5",
+      "character/8012": "84aaf954066f17f1f49755c013c58bd2b85b4f2c612aae39e43785171a84d42e",
       "lightcone": "b0e9b4e3015295de340bc9b8328e0071051b749930a2d59025b89829fc82b89a",
       "lightcone/21063": "557200d97521c55dd1fe4be93594f90b229c5246b0bcc83db8d0126384762e0f",
       "lightcone/21067": "1c0b98c862b3c66e4f4a71e70e9cca6c63d2a4cc559d3db7db062d7ff83adb4b",
@@ -118,8 +118,5 @@
     },
     "version": "4.8.51"
   },
-  "candidate": {
-    "count": 1,
-    "fingerprint": "00b10b808874f37f4ac2380dd354a37af31489c62932142e4cae141da0ab0d99"
-  }
+  "candidate": null
 }
